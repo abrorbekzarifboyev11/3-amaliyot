@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stol band qilish — Dasturxon choyxonasi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/ui.js" defer></script>
+</head>
+<body>
+  <header class="sarlavha">
+    <a class="logo" href="index.html">Dasturxon</a>
+    <button type="button" class="menyu-tugma" id="menyu-tugma" aria-expanded="false" aria-controls="nav" aria-label="Menyuni ochish">&#9776;</button>
+    <nav id="nav" class="nav">
+      <a href="index.html">Bosh sahifa</a>
+      <a href="katalog.html">Menyu</a>
+      <a href="aloqa.html" class="faol" aria-current="page">Stol band qilish</a>
+      <span class="sevimli-belgi" title="Sevimli taomlar">&#9829; <span id="sevimli-soni">0</span></span>
+      <button type="button" class="tema-tugma" id="tema-tugma" aria-label="Tungi rejimni almashtirish">&#9790;</button>
+    </nav>
+  </header>
+  <main class="tor">
+    <h1>Stol band qilish</h1>
+    <p>Barcha maydonlar majburiy, izoh bundan mustasno. Band qilingan stol 15 daqiqa kutiladi.</p>
+    <form id="aloqa-forma" novalidate>
+      <label for="ism">Ismingiz</label>
+      <input id="ism" name="ism" type="text" autocomplete="name">
+      <small class="xato" data-xato="ism"></small>
+
+      <label for="telefon">Telefon</label>
+      <input id="telefon" name="telefon" type="tel" placeholder="+998901234567" autocomplete="tel">
+      <small class="xato" data-xato="telefon"></small>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email">
+      <small class="xato" data-xato="email"></small>
+
+      <label for="sana">Sana</label>
+      <input id="sana" name="sana" type="date">
+      <small class="xato" data-xato="sana"></small>
+
+      <label for="vaqt">Vaqt</label>
+      <select id="vaqt" name="vaqt">
+        <option value="">Tanlang</option>
+        <option>10:00</option><option>12:00</option><option>14:00</option>
+        <option>16:00</option><option>18:00</option><option>20:00</option>
+      </select>
+      <small class="xato" data-xato="vaqt"></small>
+
+      <label for="joy">Stol turi</label>
+      <select id="joy" name="joy">
+        <option value="">Tanlang</option>
+        <option>Zal</option><option>Ayvon (tapchan)</option><option>Alohida xona</option>
+      </select>
+      <small class="xato" data-xato="joy"></small>
+
+      <label for="mehmon">Mehmonlar soni</label>
+      <input id="mehmon" name="mehmon" type="number" min="1" max="20" inputmode="numeric">
+      <small class="xato" data-xato="mehmon"></small>
+
+      <label for="izoh">Izoh (ixtiyoriy)</label>
+      <textarea id="izoh" name="izoh" rows="4" placeholder="Masalan: tug'ilgan kun, bolalar kursisi kerak"></textarea>
+      <small class="xato" data-xato="izoh"></small>
+
+      <button type="submit" class="tugma asosiy">Stolni band qilish</button>
+      <p class="muvaffaqiyat" id="muvaffaqiyat" role="status" hidden></p>
+    </form>
+  </main>
+  <footer class="pastki">&copy; 2026 Dasturxon choyxonasi. Abu Rayhon Beruniy nomidagi UrDU, Web dasturlashga kirish, 4-amaliy ish.</footer>
+</body>
+</html>

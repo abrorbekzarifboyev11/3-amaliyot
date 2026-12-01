@@ -1,0 +1,109 @@
+:root {
+  --bg: #eef2f6; --karta: #ffffff; --matn: #14202b; --xira: #55677a;
+  --chiziq: #d3dce5; --asosiy: #1c4e80; --asosiy-matn: #ffffff; --xato: #b3261e; --yaxshi: #1b7a43;
+}
+:root[data-tema="tungi"] {
+  --bg: #0f161c; --karta: #18222b; --matn: #e6edf3; --xira: #9bb0c2;
+  --chiziq: #2a3a47; --asosiy: #7fb4ea; --asosiy-matn: #0a1b2e; --xato: #ff8a80; --yaxshi: #6fd39a;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--matn);
+  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.55;
+}
+body.qulf { overflow: hidden; }
+main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+main.tor { max-width: 560px; }
+a { color: var(--asosiy); }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 16px; }
+:focus-visible { outline: 3px solid var(--asosiy); outline-offset: 2px; }
+
+/* sarlavha va menyu */
+.sarlavha {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  padding: 12px 16px; background: var(--karta); border-bottom: 1px solid var(--chiziq);
+}
+.logo { font-weight: 800; font-size: 1.25rem; text-decoration: none; color: var(--matn); }
+.nav { display: flex; align-items: center; gap: 16px; }
+.nav a { text-decoration: none; color: var(--xira); padding: 4px 0; }
+.nav a.faol { color: var(--matn); border-bottom: 2px solid var(--asosiy); }
+.sevimli-belgi { color: var(--asosiy); font-weight: 700; }
+.menyu-tugma, .tema-tugma {
+  background: none; border: 1px solid var(--chiziq); color: var(--matn);
+  border-radius: 8px; padding: 4px 10px; font-size: 1.1rem; cursor: pointer;
+}
+.menyu-tugma { display: none; }
+
+/* bosh sahifa */
+.qahramon { padding: 56px 0 32px; max-width: 640px; }
+.qahramon h1 { font-size: 2.6rem; }
+.qahramon p { color: var(--xira); font-size: 1.1rem; }
+.ustunlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 24px; }
+.ustunlar article { background: var(--karta); border: 1px solid var(--chiziq); border-radius: 12px; padding: 16px; }
+.ustunlar h2 { font-size: 1.1rem; margin: 0 0 6px; }
+.ustunlar p { margin: 0; color: var(--xira); }
+
+/* tugmalar */
+.tugma {
+  display: inline-block; background: var(--karta); color: var(--matn); border: 1px solid var(--chiziq);
+  border-radius: 8px; padding: 8px 14px; font: inherit; cursor: pointer; text-decoration: none;
+}
+.tugma:hover { border-color: var(--asosiy); }
+.tugma.asosiy { background: var(--asosiy); color: var(--asosiy-matn); border-color: var(--asosiy); font-weight: 700; }
+.tugma.yurak.faol { color: #e0245e; border-color: #e0245e; }
+
+/* statistika va boshqaruv */
+.statistika { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.statistika div { background: var(--karta); border: 1px solid var(--chiziq); border-radius: 12px; padding: 12px 16px; display: flex; flex-direction: column; }
+.statistika .son { font-size: 1.4rem; font-weight: 800; }
+.statistika div span:last-child { color: var(--xira); font-size: .9rem; }
+.boshqaruv { display: grid; grid-template-columns: 2fr 1fr 1.4fr; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: .9rem; }
+input, select, textarea {
+  font: inherit; padding: 9px 10px; border: 1px solid var(--chiziq); border-radius: 8px;
+  background: var(--karta); color: var(--matn);
+}
+.hisob { color: var(--xira); margin: 16px 0 8px; }
+
+/* kartalar */
+.tarmoq { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.karta { background: var(--karta); border: 1px solid var(--chiziq); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+.karta img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.karta h3 { margin: 4px 0 0; font-size: 1.05rem; }
+.kat { margin: 0; color: var(--xira); font-size: .85rem; }
+.narx { margin: 0; font-weight: 800; font-size: 1.1rem; }
+.holat { font-size: .85rem; font-weight: 600; }
+.holat.bor { color: var(--yaxshi); } .holat.yoq { color: var(--xato); }
+.teglar { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+.teglar li { border: 1px solid var(--chiziq); border-radius: 999px; padding: 1px 10px; font-size: .8rem; color: var(--xira); }
+.tugmalar { display: flex; gap: 8px; margin-top: auto; padding-top: 8px; }
+.tugmalar .tugma:first-child { flex: 1; }
+.bosh { text-align: center; padding: 40px 0; color: var(--xira); font-size: 1.1rem; }
+[hidden] { display: none !important; }
+
+/* modal */
+.modal { position: fixed; inset: 0; background: rgba(0, 0, 0, .55); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+.modal-oyna { position: relative; background: var(--karta); border-radius: 14px; width: min(440px, 100%); max-height: 90vh; overflow: auto; padding: 20px; }
+.modal-oyna img { width: 100%; border-radius: 10px; }
+.modal-oyna h2 { margin: 12px 0 4px; }
+.modal-oyna p { margin: 4px 0; }
+.modal-yop { position: absolute; top: 8px; right: 8px; width: 36px; height: 36px; border-radius: 50%; border: none; background: var(--karta); color: var(--matn); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+
+/* forma */
+form { display: flex; flex-direction: column; gap: 4px; margin-top: 16px; }
+form label { margin-top: 10px; }
+.xato { color: var(--xato); min-height: 1.2em; font-size: .85rem; }
+.xatoli { border-color: var(--xato); }
+form .tugma { margin-top: 14px; align-self: flex-start; }
+.muvaffaqiyat { color: var(--yaxshi); font-weight: 700; margin-top: 12px; }
+
+.pastki { text-align: center; color: var(--xira); font-size: .85rem; padding: 20px 16px; border-top: 1px solid var(--chiziq); }
+
+@media (max-width: 720px) {
+  .menyu-tugma { display: inline-block; }
+  .nav { display: none; width: 100%; flex-direction: column; align-items: flex-start; padding-top: 8px; }
+  .nav.ochiq { display: flex; }
+  .boshqaruv { grid-template-columns: 1fr; }
+  .qahramon h1 { font-size: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

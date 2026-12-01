@@ -1,0 +1,27 @@
+// js/data.js — choyxona menyusi (massiv va obyektlar)
+const taomlar = [
+  { id: 1,  nomi: "Xorazm oshi",          kategoriya: "Asosiy taomlar",   narx: 48000, mavjud: true,  rasm: "rasmlar/1.svg",  teglar: ["guruch", "mol go'shti", "mashhur"],
+    tavsif: "Qozonda sariq sabzi va mol go'shti bilan dimlangan, ustiga piyoz va no'xat solingan osh." },
+  { id: 2,  nomi: "Qo'lda cho'zilgan lag'on", kategoriya: "Asosiy taomlar", narx: 42000, mavjud: true,  rasm: "rasmlar/2.svg",  teglar: ["xamir", "sabzavot", "o'tkir"],
+    tavsif: "Uyda tayyorlangan cho'ziq xamir, go'shtli va sabzavotli qaylla bilan." },
+  { id: 3,  nomi: "Qo'y shashlik (1 sixi)", kategoriya: "Asosiy taomlar", narx: 18000, mavjud: true,  rasm: "rasmlar/3.svg",  teglar: ["qo'y go'shti", "mangalda"],
+    tavsif: "Ko'mirda pishirilgan yumshoq qo'y go'shti, piyoz va lavash bilan beriladi." },
+  { id: 4,  nomi: "Qozon kabob",          kategoriya: "Asosiy taomlar",   narx: 65000, mavjud: false, rasm: "rasmlar/4.svg",  teglar: ["qo'y go'shti", "kartoshka", "2 kishilik"],
+    tavsif: "Qozonda qovurilgan go'sht va kartoshka. Ikki kishiga yetadi." },
+  { id: 5,  nomi: "Manti",                kategoriya: "Xamir taomlari",   narx: 38000, mavjud: true,  rasm: "rasmlar/5.svg",  teglar: ["bug'da", "qovoq", "5 dona"],
+    tavsif: "Bug'da pishirilgan manti: mayda to'g'ralgan go'sht va piyoz solingan. Smetana bilan." },
+  { id: 6,  nomi: "Tandir somsa",         kategoriya: "Xamir taomlari",   narx: 14000, mavjud: true,  rasm: "rasmlar/6.svg",  teglar: ["tandirda", "issiq"],
+    tavsif: "Tandirda pishgan qatlamali somsa. Ichida go'sht va piyoz bor." },
+  { id: 7,  nomi: "Chuchvara",            kategoriya: "Xamir taomlari",   narx: 36000, mavjud: true,  rasm: "rasmlar/7.svg",  teglar: ["sho'rvali", "yangi"],
+    tavsif: "Mayda chuchvara, achchiq-chuchuk sho'rva va ko'katlar bilan." },
+  { id: 8,  nomi: "Mastava",              kategoriya: "Sho'rvalar",       narx: 32000, mavjud: true,  rasm: "rasmlar/8.svg",  teglar: ["guruch", "sho'rva"],
+    tavsif: "Guruch, sabzavot va go'sht solingan quyuq sho'rva. Qatiq bilan beriladi." },
+  { id: 9,  nomi: "Mol go'shtli sho'rva", kategoriya: "Sho'rvalar",       narx: 35000, mavjud: false, rasm: "rasmlar/9.svg",  teglar: ["go'sht", "kartoshka"],
+    tavsif: "Katta bo'lak go'sht, kartoshka va sabzi bilan uzoq qaynatilgan sho'rva." },
+  { id: 10, nomi: "Ko'k choy (choynak)",  kategoriya: "Ichimliklar",      narx: 15000, mavjud: true,  rasm: "rasmlar/10.svg", teglar: ["issiq", "choynak"],
+    tavsif: "Katta choynakda ko'k choy, ikki-uch kishiga yetadi." },
+  { id: 11, nomi: "Uy limonadi",          kategoriya: "Ichimliklar",      narx: 22000, mavjud: true,  rasm: "rasmlar/11.svg",  teglar: ["sovuq", "yalpiz", "yangi"],
+    tavsif: "Limon, yalpiz va asal bilan tayyorlangan sovuq ichimlik." },
+  { id: 12, nomi: "Pishiriq paxlava",     kategoriya: "Shirinliklar",     narx: 20000, mavjud: true,  rasm: "rasmlar/12.svg",  teglar: ["yong'oq", "asal"],
+    tavsif: "Yupqa xamir qatlamlari orasiga yong'oq solingan, asalli sharbatda ivitilgan shirinlik." }
+];

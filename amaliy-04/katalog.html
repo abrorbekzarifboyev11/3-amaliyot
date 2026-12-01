@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menyu — Dasturxon choyxonasi</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/ui.js" defer></script>
+  <script src="js/katalog.js" defer></script>
+</head>
+<body>
+  <header class="sarlavha">
+    <a class="logo" href="index.html">Dasturxon</a>
+    <button type="button" class="menyu-tugma" id="menyu-tugma" aria-expanded="false" aria-controls="nav" aria-label="Menyuni ochish">&#9776;</button>
+    <nav id="nav" class="nav">
+      <a href="index.html">Bosh sahifa</a>
+      <a href="katalog.html" class="faol" aria-current="page">Menyu</a>
+      <a href="aloqa.html">Stol band qilish</a>
+      <span class="sevimli-belgi" title="Sevimli taomlar">&#9829; <span id="sevimli-soni">0</span></span>
+      <button type="button" class="tema-tugma" id="tema-tugma" aria-label="Tungi rejimni almashtirish">&#9790;</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Menyu</h1>
+
+    <section class="statistika" aria-label="Statistika">
+      <div><span class="son" id="stat-jami">0</span><span>jami taom</span></div>
+      <div><span class="son" id="stat-ortacha">0</span><span>o'rtacha narx</span></div>
+      <div><span class="son" id="stat-qimmat">-</span><span>eng qimmat taom</span></div>
+    </section>
+
+    <section class="boshqaruv" aria-label="Qidiruv, filtr va saralash">
+      <label>Qidiruv
+        <input type="search" id="qidiruv" placeholder="Taom nomi">
+      </label>
+      <label>Bo'lim
+        <select id="kategoriya"><option value="hammasi">Hammasi</option></select>
+      </label>
+      <label>Saralash
+        <select id="tartib">
+          <option value="default">Menyudagi tartib</option>
+          <option value="narx-osish">Narx: arzondan qimmatga</option>
+          <option value="narx-kamayish">Narx: qimmatdan arzonga</option>
+          <option value="nom">Nom: alifbo tartibida</option>
+        </select>
+      </label>
+    </section>
+
+    <p class="hisob">Ko'rsatilmoqda: <strong id="soni">0</strong> ta taom</p>
+    <div class="tarmoq" id="konteyner"></div>
+    <p class="bosh" id="bosh" hidden>Hech narsa topilmadi. Qidiruv so'zini o'zgartiring yoki bo'limni «Hammasi» ga qaytaring.</p>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-oyna" role="dialog" aria-modal="true" aria-labelledby="modal-nomi">
+      <button type="button" class="modal-yop" id="modal-yop" aria-label="Yopish">&times;</button>
+      <img id="modal-rasm" src="" alt="">
+      <h2 id="modal-nomi"></h2>
+      <p id="modal-kategoriya"></p>
+      <p class="narx" id="modal-narx"></p>
+      <p id="modal-holat"></p>
+      <p id="modal-tavsif"></p>
+      <p id="modal-teglar"></p>
+    </div>
+  </div>
+  <footer class="pastki">&copy; 2026 Dasturxon choyxonasi. Abu Rayhon Beruniy nomidagi UrDU, Web dasturlashga kirish, 4-amaliy ish.</footer>
+</body>
+</html>
